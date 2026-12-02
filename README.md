@@ -456,6 +456,9 @@ Instead of the usual *native vs. distillation* split, we group methods by **the 
 - **DKDM: Data-Free Knowledge Distillation for Diffusion Models with Any Architecture** [CVPR 2025] 🔵  
   [[Paper](https://arxiv.org/abs/2409.03550)] [[Code](https://github.com/qianlong0502/DKDM)]
 
+- **FlashReFocus: Interactive Image Refocusing in Seconds** [2026] 🔵  
+  [[Paper](https://arxiv.org/abs/2610.23297)] [[Code](https://github.com/ming053l/FlashReFocus)]
+
 ---
 
 ## Unified Theory
@@ -482,6 +485,7 @@ Instead of the usual *native vs. distillation* split, we group methods by **the 
 
 | Date | Paper | Venue | Type | Category | Links |
 |------|-------|-------|:----:|:--------:|------|
+| 2026.10 | FlashReFocus: Interactive Image Refocusing in Seconds | 2026 | 🔵 | APP | [[Paper](https://arxiv.org/abs/2610.23297)] [[Code](https://github.com/ming053l/FlashReFocus)] |
 | 2026.06 | TEASR: Training-efficient Any-step Diffusion Transformer for Real-World Image Super-Resolution | 2026 | 🔵 | APP | [[Paper](https://arxiv.org/abs/2606.16188)] |
 | 2026.05 | W-Flow: One-Step Generative Modeling via Wasserstein Gradient Flows | 2026 | 🟢 | DM | [[Paper](https://arxiv.org/abs/2605.11755)] |
 | 2026.05 | FlowSR: Fast Image SR via Consistency Rectified Flow | ICCV 2025 | 🟢 | APP | [[Paper](https://arxiv.org/abs/2605.12377)] |
